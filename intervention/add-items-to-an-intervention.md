@@ -8,6 +8,8 @@ description: "Enregistrez les articles que vous utilisez ou vendez pendant une i
 
 La page **Articles** liste les produits liés à une intervention, avec leur nombre et leur prix total. Un libellé sur chaque article compare ce que vous avez utilisé avec ce qui était prévu. Vous ajoutez des articles depuis le **Catalogue**, ou en scannant leur code-barres.
 
+Cette rubrique décrit le module Articles repensé dans NFS Mobile.
+
 <!-- REVIEW: captures d'écran en anglais, et libellés à vérifier dans l'application en français. -->
 
 ## Avant de commencer
