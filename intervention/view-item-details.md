@@ -6,7 +6,9 @@ description: "Ouvrez la fiche produit d'un article pour vérifier son stock, ses
 
 ## Vue d'ensemble
 
-La page **Détails**, aussi appelée fiche produit, affiche les informations d'un article de l'intervention : sa photo, son stock, ses références, son prix unitaire et sa description. La page a été repensée : le stock et les détails s'affichent désormais l'un sous l'autre, et la quantité se choisit dans une barre en bas de l'écran.
+La page **Détails de l'article**, aussi appelée fiche produit, affiche la photo, la disponibilité, le prix, le stock, les références et la description d'un article. Vous pouvez aussi régler sa quantité et lui associer un code-barres.
+
+<!-- REVIEW: captures d'écran en anglais, et libellés à vérifier dans l'application en français. -->
 
 ## Avant de commencer
 
@@ -14,47 +16,40 @@ La page **Détails**, aussi appelée fiche produit, affiche les informations d'u
 
 ## Ouvrir les détails d'un article
 
-1. Sur la page **Articles**, appuyez sur le nom d'un article, ou sur sa photo, par exemple **Classic Water Boiler**.
-2. La page **Détails** s'ouvre.
+1. Sur la page **Articles** ou dans le **Catalogue**, appuyez sur le nom ou la photo d'un article.
+2. La page **Détails de l'article** s'ouvre.
 
-{% hint style="info" %}
-Appuyez sur le nom ou sur la photo de l'article pour ouvrir ses détails. Appuyer sur les boutons plus ou moins, ou sur la quantité à côté, n'ouvre pas les détails. Voir [Modifier les quantités](add-items-to-an-intervention.md#modifier-les-quantites).
-{% endhint %}
-
-<figure><img src="../.gitbook/assets/nfs-mobile-item-details-redesigned.png" alt="Page Détails d'un article" width="300"><figcaption><p>Page Détails d'un article</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/nfs-mobile-items2-details-unplanned.png" alt="Détails d'un article en rupture de stock" width="300"><figcaption><p>Détails d'un article en rupture de stock</p></figcaption></figure>
 
 ## Lire les détails d'un article
 
-La page affiche, de haut en bas :
+| Information | Description |
+| ----------- | ----------- |
+| **Disponible** ou **Rupture de stock** | La disponibilité, affichée sur la photo. |
+| Famille, nom et prix | Par exemple **VOITURES**, **Renault**, **110,00 €** hors taxe. |
+| **Véhicule** | Le stock dans votre véhicule. |
+| **Agence** | Le stock en agence. |
+| **Référence interne** et **Référence externe** | Les références de l'article. |
+| **Code-barres** | Le code-barres associé à l'article. **À définir** signifie qu'il n'y en a pas. Une étoile rouge signifie qu'il est obligatoire. |
+| **Prévu pour l'intervention** | **Non prévu** pour un article qui n'était pas prévu. |
+| Champs supplémentaires | Les champs que votre entreprise ajoute. Appuyez sur le crayon pour en modifier un. |
+| **Description** | La description de l'article. |
 
-| Section | Information | Description |
-| ------- | ----------- | ----------- |
-| Nom et photo | Nom de l'article | Le nom de l'article et sa photo, ou une image de remplacement s'il n'a pas de photo. |
-| **En stock** | **Dans mon stock** | La quantité disponible dans votre propre stock, par exemple **0**. Le libellé **Rupture de stock** s'affiche lorsque votre stock est vide. |
-| **En stock** | **En agence** | La quantité disponible en agence, par exemple **350**. |
-| **Détails** | **Référence externe** | La référence de l'article, par exemple **C24ABD-E34092**. |
-| **Détails** | **Numéro de série** | Le numéro de série de l'article pour cette intervention. Voir [Scanner ou saisir un numéro de série](scan-a-serial-number.md). |
-| **Détails** | **Famille** | La famille de l'article, par exemple **Chaudière**. |
-| **Détails** | **Prix unitaire** | Le prix d'une unité, par exemple **€43.99**. |
-| **Description** | | La description de l'article. Faites défiler vers le bas pour la lire. |
+<figure><img src="../.gitbook/assets/nfs-mobile-items2-details-planned.png" alt="Stock du véhicule et de l'agence" width="300"><figcaption><p>Stock dans le véhicule et en agence</p></figcaption></figure>
 
-En bas de l'écran, la barre de quantité affiche la quantité de l'article pour l'intervention, par exemple **17**. Appuyez sur le bouton moins ou plus pour la modifier.
+## Associer un code-barres
 
-## Lorsque l'intervention n'est pas démarrée
+1. Sur la ligne **Code-barres**, appuyez sur **Associer**, ou sur **Remplacer** si l'article a déjà un code-barres.
+2. Scannez ou saisissez le code. Voir [Scanner ou saisir un numéro de série](scan-a-serial-number.md).
 
-Tant que vous n'avez pas démarré l'intervention, la page **Détails** affiche le stock et les références, mais pas le champ **Numéro de série** ni la barre de quantité.
+## Régler la quantité
 
-<figure><img src="../.gitbook/assets/nfs-mobile-item-details-before-start.png" alt="Page Détails avant le démarrage de l'intervention" width="300"><figcaption><p>Page Détails avant le démarrage de l'intervention</p></figcaption></figure>
+1. En bas de la page, appuyez sur le bouton moins ou plus.
+2. Appuyez sur **Terminé** pour revenir à la page précédente.
 
-Démarrez l'intervention pour scanner ou saisir un numéro de série. Voir [Démarrer une intervention](start-an-intervention.md).
+<!-- REVIEW: confirmer les étapes Associer et Remplacer, et si le stock Agence ne s'affiche que pour certains articles. -->
 
-## Fermer les détails
-
-Pour revenir à la page **Articles**, appuyez sur la croix bleue en haut à droite.
-
-<!-- REVIEW: confirmer que la barre de quantité permet de modifier la quantité de l'article et que le nombre affiché est la quantité utilisée. Confirmer aussi comment les stocks Dans mon stock et En agence sont mis à jour, et pourquoi un article avec 16 en stock est quand même libellé Rupture de stock dans la vidéo. -->
-
-Votre entreprise peut ajouter des **champs supplémentaires** sous le **Prix unitaire**. Voir [Consulter et modifier les champs supplémentaires d'un article](edit-extra-item-fields.md).
+Votre entreprise peut ajouter des **champs supplémentaires**. Voir [Consulter et modifier les champs supplémentaires d'un article](edit-extra-item-fields.md).
 
 ## Rubriques associées
 

@@ -68,6 +68,8 @@ L'application affiche des messages lorsqu'une étape est bloquée, lorsqu'elle t
 | Message | Signification | Que faire |
 | ------- | ------------- | --------- |
 | **Aucun résultat trouvé** | Aucun rapport ne correspond à ce que vous avez saisi. | Saisissez une autre partie du nom. Voir [Ajouter et supprimer un rapport pendant une intervention](../intervention/add-a-report.md). |
+| **Aucun article ne correspond à votre recherche. Veuillez affiner vos critères.** | Aucun article du catalogue ne correspond à la recherche ou au filtre des familles. | Modifiez le texte, ou appuyez sur **Tout afficher** dans le filtre des familles. Voir [Ajouter des articles à une intervention](../intervention/add-items-to-an-intervention.md). |
+| **Chargement des produits** | Le catalogue est en cours de chargement. | Patientez. Voir [Ajouter des articles à une intervention](../intervention/add-items-to-an-intervention.md). |
 
 ## Lorsqu'un écran n'a pas l'aspect attendu
 

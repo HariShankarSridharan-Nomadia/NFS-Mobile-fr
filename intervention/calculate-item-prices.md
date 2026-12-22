@@ -11,69 +11,37 @@ La page **Articles** peut calculer un prix pour chaque article de deux façons :
 * À partir du **catalogue de produits** : l'application multiplie le prix unitaire de chaque produit par sa quantité.
 * À partir d'un **service externe personnalisé** : l'application envoie les articles à une adresse web que définit votre entreprise, et récupère les prix. Pour chaque article, le service renvoie désormais le prix hors taxe, le montant de la taxe et le prix toutes taxes comprises, et pour l'intervention le taux de taxe et le total. Auparavant, il ne renvoyait que le total.
 
-Le calcul ne démarre plus automatiquement à l'ouverture de l'intervention. Il démarre uniquement lorsque vous appuyez sur le bouton calculatrice.
-
 ## Avant de commencer
 
-* L'intervention est en cours. Le bouton calculatrice apparaît une fois l'intervention démarrée. Voir [Démarrer une intervention](start-an-intervention.md).
+* L'intervention est en cours. Voir [Démarrer une intervention](start-an-intervention.md).
 * L'intervention contient des articles. Voir [Ajouter des articles à une intervention](add-items-to-an-intervention.md).
 * Votre administrateur a configuré le calcul des prix. Voir [Configuration du calcul des prix](../configuration/price-calculation-setup.md).
 
 ## Ouvrir les articles
 
 1. Sur la page **Intervention**, appuyez sur **Articles**.
-2. La page **Articles** liste les articles, avec le nombre d'articles et le prix total en haut.
+2. La page **Articles** liste les articles. **Articles** et **Prix total** s'affichent en haut, et se mettent à jour quand vous modifiez les quantités.
 
-<figure><img src="../.gitbook/assets/nfs-mobile-price-articles.png" alt="Page Articles" width="300"><figcaption><p>Page Articles d'une intervention en cours</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/nfs-mobile-items2-list-status.png" alt="Page Articles avec le prix total" width="300"><figcaption><p>Page Articles avec le prix total</p></figcaption></figure>
 
 ## Calculer le prix
 
-1. En bas de l'écran, appuyez sur le bouton calculatrice.
-2. Patientez pendant que **Calcul du prix** s'affiche. L'application envoie la demande à votre service de prix.
+1. En haut à droite de la page **Articles**, appuyez sur le bouton reçu.
+2. Le **Résultat** s'ouvre. Pour chaque article, il affiche la quantité, le nom et le prix.
 
-<figure><img src="../.gitbook/assets/nfs-mobile-price-calculating.png" alt="Calcul du prix" width="300"><figcaption><p>Calcul du prix</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/nfs-mobile-items2-result.png" alt="Résultat avec le prix de chaque article" width="300"><figcaption><p>Résultat avec le prix de chaque article</p></figcaption></figure>
 
-3. La page **Résultat** s'ouvre. Pour chaque article, elle affiche la quantité, le nom et les prix : le prix hors taxe (**HT**), la taxe (**TVA**) et le prix toutes taxes comprises (**TTC**). Les libellés suivent la langue de votre appareil.
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-result.png" alt="Page Résultat" width="300"><figcaption><p>Page Résultat avec le détail de chaque article</p></figcaption></figure>
-
-En bas de la page, vérifiez :
+En bas, vérifiez :
 
 | Champ | Description |
 | ----- | ----------- |
-| **TVA** | Le taux de taxe, par exemple **20 %**. |
-| **Nombre d'articles** | Le nombre total d'articles, par exemple **12**. |
-| **Prix total** | Le prix total toutes taxes comprises. |
+| **TVA** | La taxe. **--** signifie qu'aucun montant de taxe n'est indiqué. |
+| **Nombre d'articles** | Le nombre total d'articles, par exemple **21**. |
+| **Prix total** | Le prix total, par exemple **2 227,00 €**. |
 
-4. Appuyez sur **Fermer** pour revenir à la page **Articles**. Le prix total est affiché en haut.
+3. Appuyez sur **Fermer** pour revenir à la page **Articles**.
 
-## Recalculer après une modification
-
-Lorsque vous modifiez les articles, le prix que vous avez calculé n'est plus valide, et l'application l'affiche barré.
-
-1. Ajoutez ou supprimez des articles, ou modifiez une quantité.
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-invalid.png" alt="Prix barré" width="300"><figcaption><p>Le prix est barré après une modification</p></figcaption></figure>
-
-2. Appuyez de nouveau sur le bouton calculatrice.
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-result-two.png" alt="Nouveau résultat" width="300"><figcaption><p>Nouveau résultat avec 13 articles</p></figcaption></figure>
-
-3. Pour ajouter un article qui n'était pas planifié, appuyez sur le bouton panier, filtrez par famille de produits, puis choisissez le produit. Voir [Ajouter des articles à une intervention](add-items-to-an-intervention.md#rechercher-dans-le-catalogue).
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-families.png" alt="Familles de produits" width="300"><figcaption><p>Familles de produits</p></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-catalogue-loading.png" alt="Chargement des produits" width="300"><figcaption><p>Chargement des produits</p></figcaption></figure>
-
-4. Appuyez encore une fois sur le bouton calculatrice. Dans l'exemple, l'intervention prévoyait 12 articles et le technicien en a ajouté deux, donc le résultat affiche 14 articles.
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-articles-added.png" alt="Articles ajoutés" width="300"><figcaption><p>Articles ajoutés à l'intervention</p></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-result-fourteen.png" alt="Résultat avec 14 articles" width="300"><figcaption><p>Résultat avec 14 articles</p></figcaption></figure>
-
-{% hint style="warning" %}
-Si vous terminez l'intervention avec un prix barré, l'application n'envoie aucun prix à NFS, car le prix n'est pas valide. Recalculez toujours après une modification, et avant de terminer.
-{% endhint %}
+<!-- REVIEW: confirmer le fonctionnement du service de prix personnalisé avec la nouvelle page Articles (détail de la taxe, prix barré). Libellés à vérifier dans l'application en français. -->
 
 ## Terminer l'intervention
 

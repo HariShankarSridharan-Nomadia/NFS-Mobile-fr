@@ -157,6 +157,8 @@ Voir aussi [Articles et prix](intervention/items-and-prices.md).
 | ---------- | ------- |
 | Enregistrer les articles que j'ai utilisés | [Ajouter des articles à une intervention](intervention/add-items-to-an-intervention.md) |
 | Vérifier le stock et le prix d'un article | [Consulter les détails d'un article](intervention/view-item-details.md) |
+| Ajouter un article depuis le catalogue, ou en scannant son code-barres | [Ajouter des articles à une intervention](intervention/add-items-to-an-intervention.md) |
+| Comparer les articles utilisés aux quantités prévues | [Ajouter des articles à une intervention](intervention/add-items-to-an-intervention.md) |
 | Voir ou modifier les champs supplémentaires d'un article | [Consulter et modifier les champs supplémentaires d'un article](intervention/edit-extra-item-fields.md) |
 | Renseigner les champs obligatoires d'un article, ou choisir une valeur dans une liste | [Champs obligatoires et listes déroulantes sur les articles](intervention/mandatory-and-list-item-fields.md) |
 | Scanner un numéro de série | [Scanner ou saisir un numéro de série](intervention/scan-a-serial-number.md) |
