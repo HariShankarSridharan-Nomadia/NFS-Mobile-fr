@@ -40,7 +40,7 @@ Le libellé coloré d'un article indique où vous en êtes.
 
 1. Appuyez sur le bouton plus d'un article pour en ajouter un.
 2. Appuyez sur le bouton moins pour en retirer un.
-3. Vérifiez le libellé de l'article et le **Prix total** en haut. Ils se mettent à jour quand vous modifiez la quantité.
+3. Vérifiez le libellé de l'article et le **Prix total** en haut. Le prix est calculé automatiquement quand vous augmentez ou diminuez une quantité : il n'y a pas de bouton de calcul à toucher.
 4. Lorsque la liste est correcte, appuyez sur **Valider**.
 
 Pour consulter la fiche produit d'un article, voir [Consulter les détails d'un article](view-item-details.md). Pour retirer complètement un article, voir [Retirer un article](remove-an-item.md).

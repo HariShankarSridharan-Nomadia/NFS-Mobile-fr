@@ -69,7 +69,7 @@ Cette fonctionnalité nécessite une version récente de NFS dans le back-office
 ## Vérifier le résultat dans l'application
 
 1. Dans NFS Mobile, ouvrez une intervention et appuyez sur **Articles**. Le produit est listé avec son prix unitaire, par exemple **Boiler - UP ET : €50.00**.
-2. Choisissez une quantité, puis appuyez sur le bouton calculatrice. La page **Résultat** affiche le prix. Voir [Calculer le prix des articles](../intervention/calculate-item-prices.md).
+2. Choisissez une quantité. Le prix est calculé automatiquement. Appuyez sur le bouton reçu pour le voir dans le **Résultat**. Voir [Calculer le prix des articles](../intervention/calculate-item-prices.md).
 
 ## Rubriques associées
 

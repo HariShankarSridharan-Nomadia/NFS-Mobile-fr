@@ -11,6 +11,8 @@ La page **Articles** peut calculer un prix pour chaque article de deux façons :
 * À partir du **catalogue de produits** : l'application multiplie le prix unitaire de chaque produit par sa quantité.
 * À partir d'un **service externe personnalisé** : l'application envoie les articles à une adresse web que définit votre entreprise, et récupère les prix. Pour chaque article, le service renvoie désormais le prix hors taxe, le montant de la taxe et le prix toutes taxes comprises, et pour l'intervention le taux de taxe et le total. Auparavant, il ne renvoyait que le total.
 
+Le prix est calculé automatiquement quand vous augmentez ou diminuez une quantité. Vous n'avez pas à lancer le calcul vous-même. Si votre entreprise a configuré une adresse web de calcul, l'application l'utilise. Sinon, les prix viennent du catalogue de produits.
+
 ## Avant de commencer
 
 * L'intervention est en cours. Voir [Démarrer une intervention](start-an-intervention.md).
@@ -25,6 +27,8 @@ La page **Articles** peut calculer un prix pour chaque article de deux façons :
 <figure><img src="../.gitbook/assets/nfs-mobile-items2-list-status.png" alt="Page Articles avec le prix total" width="300"><figcaption><p>Page Articles avec le prix total</p></figcaption></figure>
 
 ## Calculer le prix
+
+Le prix est déjà calculé. Pour voir le détail :
 
 1. En haut à droite de la page **Articles**, appuyez sur le bouton reçu.
 2. Le **Résultat** s'ouvre. Pour chaque article, il affiche la quantité, le nom et le prix.
